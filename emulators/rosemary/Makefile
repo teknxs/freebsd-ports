@@ -1,6 +1,7 @@
-PORTNAME=	rosemary
-DISTVERSION=	0.4.1
-CATEGORIES=	emulators
+PORTNAME=		rosemary
+DISTVERSION=		0.5.0-527
+DISTVERSIONSUFFIX=	-g1be43a8
+CATEGORIES=		emulators
 
 MAINTAINER=	teknxs@mailfence.com
 COMMENT=	Hybridized translation layer for macOS applications
@@ -23,7 +24,6 @@ USE_SDL=	sdl3
 USE_GITHUB=	yes
 GH_ACCOUNT=	microlift
 GH_PROJECT=	rosemary
-GH_TAGNAME=	v${DISTVERSION}
 
 CARGO_INSTALL=		no
 CARGO_TEST=		no
