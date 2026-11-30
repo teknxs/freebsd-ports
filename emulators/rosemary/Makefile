@@ -1,6 +1,6 @@
 PORTNAME=		rosemary
-DISTVERSION=		0.5.0-527
-DISTVERSIONSUFFIX=	-g1be43a8
+DISTVERSION=		0.5.0-605
+DISTVERSIONSUFFIX=	-g33e9fd0
 CATEGORIES=		emulators
 
 MAINTAINER=	teknxs@mailfence.com
@@ -17,7 +17,7 @@ LIB_DEPENDS=	libcurl.so:ftp/curl \
 		libwebkitgtk-6.0.so:www/webkit2-gtk \
 		libxkbcommon.so:x11/libxkbcommon
 
-USES=		cargo gl localbase openal pkgconfig sdl
+USES=		cargo gl openal pkgconfig sdl
 USE_GL=		egl opengl
 USE_SDL=	sdl3
 
