@@ -1,6 +1,7 @@
 PORTNAME=		rosemary
 DISTVERSION=		0.5.0-605
 DISTVERSIONSUFFIX=	-g33e9fd0
+PORTREVISION=		1
 CATEGORIES=		emulators
 
 MAINTAINER=	teknxs@mailfence.com

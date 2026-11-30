@@ -1,0 +1,17 @@
+[
+{ type: install
+  message: <<EOM
+Some programs that are run under Rosemary will use KERN_PROC_VMMAP, which can be
+expensive on the CPU if calculating resident count is enabled. If performance is
+degraded, you must skip this with
+
+# sysctl kern.proc_vmmap_skip_resident_count=1
+
+in order to improve performance and decrease CPU usage.
+
+To make this change permanent, append the line below to /etc/sysctl.conf:
+
+   kern.proc_vmmap_skip_resident_count=1
+EOM
+}
+]
