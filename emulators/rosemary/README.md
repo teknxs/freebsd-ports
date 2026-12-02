@@ -4,10 +4,10 @@ The FreeBSD Port for Rosemary
 
 ## Changes
 
-> [!NOTE]
+> [!NOTE] 
 > It is recommended to set the sysctl variable 
-> `kern.proc_vmmap_skip_resident_count=1` instead the below environment 
-> variable if you are having performance issues. Superuser permissions are 
+> `kern.proc_vmmap_skip_resident_count=1` instead of the below environment 
+> variable if you are having performance issues. Superuser permission is 
 > required.
 
 The `ROSEMARY_REGION_COUNT_REUSE` environment variable 

@@ -7,8 +7,6 @@ degraded, you must skip this with
 
 # sysctl kern.proc_vmmap_skip_resident_count=1
 
-in order to improve performance and decrease CPU usage.
-
 To make this change permanent, append the line below to /etc/sysctl.conf:
 
    kern.proc_vmmap_skip_resident_count=1

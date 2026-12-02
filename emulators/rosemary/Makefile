@@ -1,7 +1,6 @@
 PORTNAME=		rosemary
-DISTVERSION=		0.5.0-605
-DISTVERSIONSUFFIX=	-g33e9fd0
-PORTREVISION=		1
+DISTVERSION=		0.5.0-613
+DISTVERSIONSUFFIX=	-gc8d207b
 CATEGORIES=		emulators
 
 MAINTAINER=	teknxs@mailfence.com
@@ -13,14 +12,14 @@ LICENSE_FILE=	${WRKSRC}/LICENSE
 
 ONLY_FOR_ARCHS=	amd64
 
-LIB_DEPENDS=	libcurl.so:ftp/curl \
-		libvulkan.so:graphics/vulkan-loader \
-		libwebkitgtk-6.0.so:www/webkit2-gtk \
-		libxkbcommon.so:x11/libxkbcommon
+LIB_DEPENDS=	libcurl.so:ftp/curl
+RUN_DEPENDS=	libglvnd>0:graphics/libglvnd \
+		libxkbcommon>0:x11/libxkbcommon \
+		openal-soft>0:audio/openal-soft \
+		sdl3>=3.4.0:devel/sdl3 \
+		vulkan-loader>0:graphics/vulkan-loader
 
-USES=		cargo gl openal pkgconfig sdl
-USE_GL=		egl opengl
-USE_SDL=	sdl3
+USES=		cargo pkgconfig
 
 USE_GITHUB=	yes
 GH_ACCOUNT=	microlift
