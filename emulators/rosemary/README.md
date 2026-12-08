@@ -2,22 +2,18 @@
 
 The FreeBSD Port for Rosemary
 
-## Changes
+## Troubleshooting
 
-> [!NOTE] 
-> It is recommended to set the sysctl variable 
-> `kern.proc_vmmap_skip_resident_count=1` instead of the below environment 
-> variable if you are having performance issues. Superuser permission is 
-> required.
+> [!IMPORTANT] 
+> Superuser permission is required to modify sysctl variables.
 
-The `ROSEMARY_REGION_COUNT_REUSE` environment variable 
-[is patched](./files/patch-crates_starnix_src_sys_freebsd.rs) to accept 
-duration values, in seconds. `REUSE_REGION_COUNT` was hardcoded to one second 
-when the value was != 0 or otherwise unempty, but it has now been replaced with 
-a function. Setting the environment variable to any non-numeric value (eg. 
-`true`, `on`, etc.) is unsupported.
+### I keep getting lag spikes!
 
-Higher values ease resource usage on lower-end hardware but can result in stale 
-counts.
+The `kern.proc_vmmap_skip_resident_count` sysctl variable is the most likely 
+culprit here, which if set to `0` (default), will cause the memory for each 
+process to be manually counted; the FreeBSD implementation is very inefficient 
+here.
 
-Default value: unset
+It is highly recommended to disable this with 
+`sysctl kern.proc_vmmap_skip_resident_count=1`, or append to `/etc/sysctl.conf` 
+for persistence after reboot.

@@ -1,6 +1,6 @@
 PORTNAME=		rosemary
-DISTVERSION=		0.5.0-643
-DISTVERSIONSUFFIX=	-g844e357
+DISTVERSION=		0.5.0-728
+DISTVERSIONSUFFIX=	-g4d6cd0e
 CATEGORIES=		emulators
 
 MAINTAINER=	teknxs@mailfence.com
@@ -25,9 +25,9 @@ USE_GITHUB=	yes
 GH_ACCOUNT=	microlift
 GH_PROJECT=	rosemary
 
+CARGO_BUILD_ARGS=	--bin rosemary
 CARGO_INSTALL=		no
 CARGO_TEST=		no
-CARGO_BUILD_ARGS=	--bin rosemary
 
 do-install:
 	${INSTALL_PROGRAM} ${CARGO_TARGET_DIR}/release/${PORTNAME} \
