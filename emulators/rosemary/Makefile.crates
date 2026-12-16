@@ -391,6 +391,6 @@ CARGO_CRATES=	ab_glyph_rasterizer-0.1.9 \
 		zvariant_derive-5.15.1 \
 		zvariant_utils-4.2.0 \
 		function_traits@git+https://github.com/microlift/function_traits.git\#42187a3cf67033650e4c04d6cc1dd97614c85146 \
-		cranelift,cranelift-assembler-x64,cranelift-assembler-x64-meta,cranelift-bforest,cranelift-bitset,cranelift-codegen,cranelift-codegen-meta,cranelift-codegen-shared,cranelift-control,cranelift-entity,cranelift-frontend,cranelift-isle,cranelift-jit,cranelift-module,cranelift-native,cranelift-object,cranelift-srcgen,wasmtime-internal-core,wasmtime-internal-jit-icache-coherence@git+https://github.com/microlift/wasmtime?branch=microlift_experimental\#659860412ce9b003bcdf534133d0212b72a330b4 \
 		mmapio@git+https://github.com/microlift/mmapio\#63737181a5d41923a8c8d9a837f1460c102c0ada \
-		microlift@git+https://github.com/microlift/microlift?rev=14f5b3e02c95132fb9726e4c109917bbe2068e90\#14f5b3e02c95132fb9726e4c109917bbe2068e90
+		microlift@git+https://github.com/microlift/microlift?rev=ed9a4552a0d5438a8bb130c3f2e218e5859fe527\#ed9a4552a0d5438a8bb130c3f2e218e5859fe527 \
+		cranelift,cranelift-assembler-x64,cranelift-assembler-x64-meta,cranelift-bforest,cranelift-bitset,cranelift-codegen,cranelift-codegen-meta,cranelift-codegen-shared,cranelift-control,cranelift-entity,cranelift-frontend,cranelift-isle,cranelift-jit,cranelift-module,cranelift-native,cranelift-object,cranelift-srcgen,wasmtime-internal-core,wasmtime-internal-jit-icache-coherence@git+https://github.com/microlift/wasmtime?branch=microlift_experimental\#dee271797545dff1b56ae20c5955f671c558a415
