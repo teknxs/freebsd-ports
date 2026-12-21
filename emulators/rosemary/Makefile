@@ -1,6 +1,5 @@
 PORTNAME=		rosemary
-DISTVERSION=		0.5.0-914
-DISTVERSIONSUFFIX=	-g53304e6
+DISTVERSION=		0.6.1
 CATEGORIES=		emulators
 
 MAINTAINER=	teknxs@mailfence.com
@@ -24,6 +23,7 @@ USES=		cargo pkgconfig
 USE_GITHUB=	yes
 GH_ACCOUNT=	microlift
 GH_PROJECT=	rosemary
+GH_TAGNAME=	v${DISTVERSION}
 
 CARGO_BUILD_ARGS=	--bin rosemary
 CARGO_INSTALL=		no
